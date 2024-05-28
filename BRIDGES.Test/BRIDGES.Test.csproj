@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
 		<Title>BRIDGES.Test</Title>
@@ -6,7 +6,7 @@
 		<Company>École des Ponts ParisTech</Company>
 		<Description>Test project for the BRIDGES class library.</Description>
 
-		<TargetFramework>net6.0</TargetFramework>
+		<TargetFramework>netcoreapp3.1</TargetFramework>
 
 		<RepositoryUrl>https://github.com/Ecole-des-Ponts-ParisTech/BRIDGES</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>

@@ -426,7 +426,6 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes.Abstract
 
         #endregion
 
-
         #region Override : Object
 
         /// <inheritdoc cref="object.Equals(object)"/>
@@ -448,7 +447,6 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes.Abstract
         }
 
         #endregion
-
 
         #region Explicit : IMesh<TPosition>
 
