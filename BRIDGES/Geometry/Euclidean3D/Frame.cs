@@ -75,7 +75,7 @@ namespace BRIDGES.Geometry.Euclidean3D
                 throw new ArgumentException("The given axes are not linearly independent.");
             }
 
-            // Instanciation of the Fields
+            // Instantiation of the Fields
             _axes = new Vector[3];
 
             // Initialisation of the Fields
@@ -108,7 +108,7 @@ namespace BRIDGES.Geometry.Euclidean3D
                 throw new ArgumentException("The given axes are not linearly independent.");
             }
 
-            // Instanciation of the fields
+            // Instantiation of the fields
             _axes = new Vector[3];
 
             // Initialisation of the fields

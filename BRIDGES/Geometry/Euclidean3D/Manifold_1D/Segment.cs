@@ -124,12 +124,12 @@ namespace BRIDGES.Geometry.Euclidean3D
         /// </summary>
         /// <param name="parameter"> Positive length parameter. </param>
         /// <returns> The <see cref="Point"/> on the <see cref="Segment"/> at the given length parameter. </returns>
-        /// <exception cref="ArgumentOutOfRangeException"> The arc length parameter can not be negative. </exception>
+        /// <exception cref="ArgumentOutOfRangeException"> The arc length parameter cannot be negative. </exception>
         /// <exception cref="ArgumentOutOfRangeException"> The arc length parameter is larger than the curve length. </exception>
         private Point PointAt_ArcLengthParameter(double parameter)
         {
             // If the parameter is larger than the curve length.
-            if (parameter < 0.0) { throw new ArgumentOutOfRangeException("The arc length parameter can not be negative."); }
+            if (parameter < 0.0) { throw new ArgumentOutOfRangeException("The arc length parameter cannot be negative."); }
             if (Length() < parameter) { throw new ArgumentOutOfRangeException("The arc length parameter is larger than the curve length."); }
 
             // If the parameter is lower than the curve length (and positive).

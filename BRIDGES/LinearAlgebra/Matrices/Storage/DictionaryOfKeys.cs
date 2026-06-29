@@ -12,7 +12,7 @@ namespace BRIDGES.LinearAlgebra.Matrices.Storage
         #region Fields
 
         /// <summary>
-        /// Values for the sparse matrix associated with there row-column pair.
+        /// Values for the sparse matrix associated with their row-column pair.
         /// </summary>
         private Dictionary<(int, int), double> _values;
 
@@ -67,7 +67,7 @@ namespace BRIDGES.LinearAlgebra.Matrices.Storage
         /// </summary>
         /// <param name="row"> Row index.</param>
         /// <param name="column"> Column index. </param>
-        /// <returns> <see langword="true"/> if the storage doesn't have element at the specified row and column index, <see langword="false"/> otherwise. </returns>
+        /// <returns> <see langword="true"/> if the storage doesn't have an element at the specified row and column index, <see langword="false"/> otherwise. </returns>
         public bool IsEmpty(int row, int column)
         {
             return (!_values.ContainsKey((row, column)));
@@ -116,7 +116,7 @@ namespace BRIDGES.LinearAlgebra.Matrices.Storage
         /// <param name="value"> Value to replace with. </param>
         /// <param name="row"> Row index of the value. </param>
         /// <param name="column"> Column index of the value. </param>
-        /// <exception cref="MethodAccessException"> No element exist at the given row and column. </exception>
+        /// <exception cref="MethodAccessException"> No element exists at the given row and column. </exception>
         public void Replace(double value, int row, int column)
         {
             if (_values.ContainsKey((row, column))) // Complexity : O(1)
@@ -125,7 +125,7 @@ namespace BRIDGES.LinearAlgebra.Matrices.Storage
             }
             else
             {
-                throw new MethodAccessException("No element exist at the given row and column.");
+                throw new MethodAccessException("No element exists at the given row and column.");
             }
         }
 
@@ -134,12 +134,12 @@ namespace BRIDGES.LinearAlgebra.Matrices.Storage
         /// </summary>
         /// <param name="row"> Row index of the value. </param>
         /// <param name="column"> Column index of the value. </param>
-        /// <exception cref="MethodAccessException"> No element exist at the given row and column. </exception>
+        /// <exception cref="MethodAccessException"> No element exists at the given row and column. </exception>
         public void Remove(int row, int column)
         {
             if (!_values.Remove((row, column)))
             {
-                throw new MethodAccessException("No element exist at the given row and column.");
+                throw new MethodAccessException("No element exists at the given row and column.");
             }
         }
 
@@ -164,7 +164,7 @@ namespace BRIDGES.LinearAlgebra.Matrices.Storage
         }
         
         /// <summary>
-        /// Makes the storage symmetrical by applying the operation s1/2*(A^T+A)
+        /// Makes the storage symmetrical by applying the operation 1/2*(A^T+A)
         /// </summary>
         public void MakeSymmetric()
         {
@@ -211,7 +211,7 @@ namespace BRIDGES.LinearAlgebra.Matrices.Storage
 
         /// <summary>
         /// Returns an enumerator which reads through the non-zero components of the current <see cref="DictionaryOfKeys"/>. <br/>
-        /// The <see cref="KeyValuePair{TKey, TValue}"/> represents is composed of the row-column pair and the component value.
+        /// The <see cref="KeyValuePair{TKey, TValue}"/> is composed of the row-column pair and the component value.
         /// </summary>
         /// <returns> The enumerator of the <see cref="DictionaryOfKeys"/>. </returns>
         public IEnumerator<KeyValuePair<(int, int), double>> GetNonZeros()

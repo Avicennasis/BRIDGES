@@ -22,7 +22,7 @@ namespace BRIDGES.Geometry.Euclidean3D
         #region Properties
 
         /// <summary>
-        /// Gets a boolean evaluating whether the current <see cref="Circle"/> is closed or not;
+        /// Gets a boolean evaluating whether the current <see cref="Circle"/> is closed or not.
         /// </summary>
         public bool IsClosed { get { return true; } }
 
@@ -108,7 +108,7 @@ namespace BRIDGES.Geometry.Euclidean3D
         /// <summary>
         /// Evaluates the current <see cref="Circle"/> at the given angle.
         /// </summary>
-        /// <param name="angle"> Value of the anlgle (in radians). </param>
+        /// <param name="angle"> Value of the angle (in radians). </param>
         /// <returns> The <see cref="Point"/> on the <see cref="Circle"/> at the given angle. </returns>
         public Point PointAt(double angle)
         {

@@ -74,7 +74,7 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes.HalfedgeMesh
         /// <param name="endVertex"> End vertex of the halfedge. </param>
         internal HeHalfedge(int index, HeVertex<TPosition> startVertex, HeVertex<TPosition> endVertex)
         {
-            // Instanciate properties
+            // Instantiate properties
             PrevHalfedge = null;
             NextHalfedge = null;
             PairHalfedge = null;
@@ -97,7 +97,7 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes.HalfedgeMesh
         /// <param name="adjacentFace"> Adjacent face of the halfedge. </param>
         internal HeHalfedge(int index, HeVertex<TPosition> startVertex, HeVertex<TPosition> endVertex, HeFace<TPosition> adjacentFace)
         {
-            // Instanciate properties
+            // Instantiate properties
             PrevHalfedge = null;
             NextHalfedge = null;
             PairHalfedge = null;
@@ -171,14 +171,14 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes.HalfedgeMesh
         /// <returns> The edge representing the current halfedge. </returns>
         public HeEdge<TPosition> GetEdge()
         {
-            // If the corresponding edge was alredday created.
+            // If the corresponding edge was already created.
             if (!(_edge is null)) { return _edge; }
 
             // Otherwise, create the corresponding edge.
             int edgeIndex = Index / 2;
             int parity = Index - (2 * edgeIndex);
 
-            // If the current halfedge index is pair.
+            // If the current halfedge index is even.
             if (parity == 0) { _edge = new HeEdge<TPosition>(this); }
             // If the current halfedge index is odd.
             else { _edge = new HeEdge<TPosition>(PairHalfedge); }

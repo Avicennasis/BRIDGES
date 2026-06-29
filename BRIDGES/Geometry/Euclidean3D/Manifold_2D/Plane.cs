@@ -23,7 +23,7 @@ namespace BRIDGES.Geometry.Euclidean3D
         public Vector XAxis { get; }
 
         /// <summary>
-        /// Gets the Y axis, the second in-plane of the current <see cref="Plane"/>.
+        /// Gets the Y axis, the second in-plane axis of the current <see cref="Plane"/>.
         /// </summary>
         public Vector YAxis { get; }
 
@@ -142,7 +142,7 @@ namespace BRIDGES.Geometry.Euclidean3D
         /// Computes the closest <see cref="Point"/> of the given <see cref="Point"/> on the current <see cref="Plane"/>.
         /// </summary>
         /// <param name="point"> <see cref="Point"/> to project on the current <see cref="Plane"/>. </param>
-        /// <returns> The new <see cref="Point"/> on the <see cref="Plane"/>, cloesest to the initial one. </returns>
+        /// <returns> The new <see cref="Point"/> on the <see cref="Plane"/>, closest to the initial one. </returns>
         public Point ClosestPoint(Point point)
         {
             double dZ = Vector.DotProduct(Origin - point, Normal);

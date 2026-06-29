@@ -72,7 +72,7 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes.HalfedgeMesh
         /// <summary>
         /// Identifies the halfedges whose end is the current vertex. 
         /// </summary>
-        /// <returns> The list of incomming halfedges. An empty list can be returned. </returns>
+        /// <returns> The list of incoming halfedges. An empty list can be returned. </returns>
         public IReadOnlyList<HeHalfedge<TPosition>> IncomingHalfedges()
         {
             List<HeHalfedge<TPosition>> result = new List<HeHalfedge<TPosition>>();
@@ -151,7 +151,7 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes.HalfedgeMesh
         /// <inheritdoc/>
         internal override void Unset()
         {
-            // Instanciate properties
+            // Instantiate properties
             OutgoingHalfedge = null;
 
             // Initialise properties
